@@ -1,0 +1,29 @@
+scenario,strategy,throughput,wait_mean,wait_p95,inveh_mean,journey_mean,journey_p95,transfers_mean,left_behind,utilisation
+Up-peak (9am),Baseline (1 bank),1715.89,48.96,128.85,73.64,122.60,229.96,0.00,85.00,0.94
+Up-peak (9am),Junction (collective),1503.77,285.55,647.38,74.06,359.62,717.92,0.52,86.00,0.88
+Up-peak (9am),Junction + dest-dispatch,1736.99,109.17,410.88,61.50,170.66,457.60,0.49,85.00,0.88
+Up-peak (9am),Junction + forecast-park,1679.82,92.40,200.10,75.62,168.02,292.12,0.49,92.00,0.93
+Up-peak (9am),Junction + max-wait 90s,1715.43,74.65,150.26,74.28,148.93,251.48,0.49,88.00,0.90
+Up-peak (9am),Junction + all,1709.46,46.09,112.15,66.97,113.06,198.15,0.49,66.00,0.94
+Up-peak (9am),Static zoning,1698.77,25.79,75.07,62.85,88.64,179.25,0.08,38.00,0.91
+Down-peak (5pm),Baseline (1 bank),1723.43,52.81,157.19,57.37,110.18,255.04,0.00,27.00,0.98
+Down-peak (5pm),Junction (collective),1729.74,56.67,150.87,56.76,113.44,238.86,0.48,37.00,0.81
+Down-peak (5pm),Junction + dest-dispatch,1729.74,56.67,150.87,56.76,113.44,238.86,0.48,37.00,0.81
+Down-peak (5pm),Junction + forecast-park,1713.47,65.40,152.94,62.33,127.73,239.15,0.49,65.00,0.87
+Down-peak (5pm),Junction + max-wait 90s,1706.19,64.52,144.06,63.19,127.71,236.93,0.49,58.00,0.80
+Down-peak (5pm),Junction + all,1728.72,70.18,158.64,62.93,133.11,253.84,0.49,52.00,0.88
+Down-peak (5pm),Static zoning,1702.59,65.67,250.26,46.99,112.66,317.01,0.07,26.00,0.92
+Inter-floor (midday),Baseline (1 bank),1652.24,40.47,118.41,50.50,90.97,195.39,0.00,4.00,0.99
+Inter-floor (midday),Junction (collective),1558.71,144.10,318.18,88.42,232.52,471.50,0.47,91.00,0.63
+Inter-floor (midday),Junction + dest-dispatch,1581.32,113.02,265.78,83.15,196.18,412.27,0.48,81.00,0.63
+Inter-floor (midday),Junction + forecast-park,1535.69,154.19,314.67,89.64,243.83,480.89,0.48,90.00,0.65
+Inter-floor (midday),Junction + max-wait 90s,1554.86,150.30,321.59,90.29,240.59,494.13,0.48,102.00,0.63
+Inter-floor (midday),Junction + all,1573.31,116.46,269.13,82.39,198.85,414.33,0.48,73.00,0.65
+Inter-floor (midday),Static zoning,1578.04,54.01,137.89,81.10,135.11,292.46,0.47,24.00,0.95
+Lunch (two-way + cross-zone),Baseline (1 bank),1763.86,30.41,82.12,61.84,92.25,183.41,0.00,18.00,0.98
+Lunch (two-way + cross-zone),Junction (collective),1731.06,62.38,153.13,68.52,130.91,250.21,0.51,32.00,0.90
+Lunch (two-way + cross-zone),Junction + dest-dispatch,1718.75,63.56,154.39,67.10,130.66,244.99,0.51,30.00,0.90
+Lunch (two-way + cross-zone),Junction + forecast-park,1737.21,70.44,171.23,69.99,140.43,264.03,0.51,39.00,0.93
+Lunch (two-way + cross-zone),Junction + max-wait 90s,1721.63,61.01,142.67,68.51,129.52,239.65,0.51,29.00,0.89
+Lunch (two-way + cross-zone),Junction + all,1719.25,58.12,140.48,65.41,123.53,235.92,0.51,28.00,0.93
+Lunch (two-way + cross-zone),Static zoning,1768.39,29.82,81.44,54.74,84.56,179.81,0.11,11.00,0.97

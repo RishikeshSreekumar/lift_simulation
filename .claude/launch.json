@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "lift-viewer",
+      "runtimeExecutable": ".venv/bin/python",
+      "runtimeArgs": ["-c", "import viewer; viewer.serve(port=8733)"],
+      "port": 8733
+    }
+  ]
+}
